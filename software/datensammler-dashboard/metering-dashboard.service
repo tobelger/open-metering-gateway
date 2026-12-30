@@ -1,0 +1,22 @@
+[Unit]
+Description=HTTPS meter dashboard
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=wmbusmeters
+Group=wmbusmeters
+ExecStart=/usr/bin/python3 -B /usr/local/libexec/metering-dashboard/dashboard.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+InaccessiblePaths=-/etc/wmbusmeters.d -/etc/wireguard -/etc/metering-backup
+ReadWritePaths=/var/lib/metering
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

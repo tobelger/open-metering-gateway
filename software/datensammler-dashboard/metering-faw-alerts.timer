@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for important wireless FAW faults
+
+[Timer]
+OnBootSec=45s
+OnUnitInactiveSec=1min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

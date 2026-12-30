@@ -1,0 +1,10 @@
+[Unit]
+Description=Update the local wM-Bus reading history
+
+[Timer]
+OnBootSec=45s
+OnUnitInactiveSec=1min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

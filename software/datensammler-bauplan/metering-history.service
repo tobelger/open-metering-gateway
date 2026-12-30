@@ -1,0 +1,16 @@
+[Unit]
+Description=Import wM-Bus readings into SQLite
+
+[Service]
+Type=oneshot
+User=wmbusmeters
+Group=wmbusmeters
+StateDirectory=metering
+StateDirectoryMode=0750
+UMask=0027
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+ExecStart=/usr/bin/python3 /usr/local/libexec/metering-history.py
+TimeoutStartSec=15min

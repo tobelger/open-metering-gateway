@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.sqlite*
+*.log
+site.env
+auth.json
+smtp.json
+*.pem

@@ -1,0 +1,11 @@
+[Unit]
+Description=Weekly metering snapshot to Synology
+
+[Timer]
+OnCalendar=Mon *-*-* 00:15:00 Europe/Berlin
+OnBootSec=5min
+Persistent=true
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target
