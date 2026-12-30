@@ -47,7 +47,8 @@ sind einreihige 1×5-Stiftleisten im 2,54-mm-Raster
 (Samtec TSW-105-07-G-S). Die Lage zeigt die
 [Oberseitenzeichnung](Top.pdf), die Belegung der
 [R1.0-Schaltplan](Open-Metering-Carrier-R10.kicad_sch).
-Die USB-C-Buchse über J14 dient zum Flashen des CM4.
+Die USB-C-Buchse über J14 dient zum Flashen des CM4. Als alternativer
+SWD-Adapter eignet sich ein [Pico mit Debugprobe](#raspberry-pi-pico-als-swd-programmer).
 
 ### Debugger und Anschluss
 
@@ -123,6 +124,123 @@ SWCLK (9), NRST (15) und GND (z. B. 4)** verwenden. Nach dem Schreiben
 und Verifizieren den Empfänger mit der Geräteabfrage und einem
 empfangenen Telegramm prüfen.
 [ST-LINK/V2, Handbuch UM1075, Tabelle 4](https://www.st.com/resource/en/user_manual/um1075-stlinkv2-incircuit-debuggerprogrammer-for-stm8-and-stm32-stmicroelectronics.pdf#page=12)
+
+## Raspberry Pi Pico als SWD-Programmer
+
+Ein **Raspberry Pi Pico H (RP2040)** kann mit Raspberry Pis
+`debugprobe` als USB-SWD-Adapter (CMSIS-DAP) dienen. Den Pico aus der
+R1.0-Steckfassung **U13** nehmen und per USB-Datenkabel am Rechner
+betreiben. In der Steckfassung ist **GP1** mit dem CM4-UART verbunden.
+Die hier verwendete Debugprobe-Firmware verwendet GP1 für den
+optionalen Ziel-Reset.
+
+### Pico vorbereiten und verdrahten
+
+1. **BOOTSEL** am Pico gedrückt halten, den Pico per USB anschließen und
+   `debugprobe_on_pico.uf2` auf das Laufwerk **RPI-RP2** kopieren. Die
+   folgende Belegung bezieht sich auf **Debugprobe v2.3.1**.
+   [Raspberry Pi: Debugprobe installieren](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html#debug-using-a-pico-series-device) ·
+   [Firmware v2.3.1](https://github.com/raspberrypi/debugprobe/releases/tag/debugprobe-v2.3.1)
+2. Pico vom USB-Kabel trennen und den Carrier ausschalten. **Einen**
+   Zielanschluss auswählen: J8 für OMS A, J9 für OMS B, J10 für Zigbee
+   oder J11 für Thread. Pin 1 ist in der
+   [Anschlussübersicht](#anschlussübersicht) quadratisch markiert.
+3. Die drei Leitungen für **SWDIO**, **SWCLK** und **GND** nach der Tabelle
+   verbinden. Den Carrier über **J3 mit 5,1 V DC** versorgen und danach
+   den Pico per USB anschließen. Vor dem Umstecken beide Versorgungen
+   wieder trennen.
+
+| Pin am gewählten J8, J9, J10 oder J11 | Signal | Raspberry Pi Pico H |
+| ---: | --- | --- |
+| 1 | VTref, 3,3-V-Referenz des Carriers | Offen lassen. Der Pico und der Carrier werden separat versorgt. |
+| 2 | SWDIO, Daten | **GP3**, physischer Pin **5** |
+| 3 | SWCLK, Takt | **GP2**, physischer Pin **4** |
+| 4 | nRESET, aktiv Low | Für die Befehle unten offen lassen. Optional **GP1**, physischer Pin **2**, wenn Hardware-Reset benötigt wird und kein anderer Ausgang die Resetleitung treibt. |
+| 5 | GND | **GND**, physischer Pin **3** |
+
+[Pico-Pinout](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html) ·
+[Debugprobe-Pinzuordnung in v2.3.1](https://github.com/raspberrypi/debugprobe/blob/debugprobe-v2.3.1/include/board_pico_config.h)
+
+### J8 und J9: OMS mit OpenOCD flashen
+
+**J8 → U4 (OMS A)** und **J9 → U6 (OMS B)**. Beide Steckleisten führen
+zum STM32WLE5 im **iM891A-XL (404921)**. Der **iU891A-XL** ist der
+komplette IMST-USB-Stick mit einem iM891A-XL als Funkmodul. Das
+Hostprotokoll hat gemeinsame Befehle. Die von `wmbusmeters` zur
+Erkennung genutzte W-M-Bus-Adressabfrage dokumentiert IMST für den
+USB-Stick. Für den Carrier ein von IMST für das **404921** und die
+vorgesehene Hostsoftware freigegebenes **SWD-Image** verwenden.
+[IMST-HCI-Spezifikation, S. 47](https://wireless-solutions.de/data/Wireless%20Solutions/Downloads/iM891A-XL-wM-Bus/WM_Bus_Gateway_HCI_Protocol_Specification.pdf#page=47) ·
+[wmbusmeters-Geräteerkennung](https://github.com/wmbusmeters/wmbusmeters/blob/ac4f295369a48ef51cb835e6920b62cbee743bd6/src/wmbus_iu891a.cc#L807)
+
+1. OpenOCD mit CMSIS-DAP und dem Zielskript `target/stm32wlx.cfg`
+   verwenden. Den angeschlossenen Empfänger zunächst erkennen und
+   seine Flash-Bank abfragen. Die Abfrage schreibt keine Firmware.
+
+   ```sh
+   openocd -f interface/cmsis-dap.cfg -c "transport select swd" \
+     -c "set DUAL_CORE 0" -f target/stm32wlx.cfg \
+     -c "reset_config none" -c "adapter speed 400" \
+     -c "init; reset halt; flash probe 0; reset run; shutdown"
+   ```
+
+2. Nach erfolgreicher Erkennung das passende Image schreiben und
+   verifizieren. `imst-404921.hex` steht hier für eine von IMST
+   bereitgestellte Intel-HEX-Datei mit den für SWD vorgesehenen
+   Zieladressen.
+
+   ```sh
+   openocd -f interface/cmsis-dap.cfg -c "transport select swd" \
+     -c "set DUAL_CORE 0" -f target/stm32wlx.cfg \
+     -c "reset_config none" -c "adapter speed 400" \
+     -c "program imst-404921.hex verify reset exit"
+   ```
+
+3. Nach dem Neustart den Empfänger über seinen USB-UART-Port abfragen
+   und ein gültiges T1-Telegramm empfangen. Für den zweiten Empfänger
+   die Leitungen bei abgeschaltetem Carrier und getrenntem Pico
+   umstecken und die Schritte wiederholen.
+
+[OpenOCD-Flash-Treiber für STM32WL](https://openocd.org/doc/html/Flash-Commands.html) ·
+[OpenOCD: Schreiben und Verifizieren](https://openocd.org/doc/html/Flash-Programming.html)
+
+### J10 und J11: Zigbee und Thread mit Simplicity Commander flashen
+
+**J10 → U8 (Zigbee)** und **J11 → U10 (Thread)**. Für beide Ziele den
+Modultyp **MGM240PB32VNN3** und eine zu diesem Modul und zur R1.0
+passende Firmware verwenden. Simplicity Commander spricht den Pico
+über die Option `--openocd` als CMSIS-DAP-Probe an.
+
+1. Mit dem Pico am gewählten Zielanschluss die Geräteinformationen
+   abrufen. Erst nach erfolgreicher Erkennung das Image schreiben.
+
+   ```sh
+   commander device info --openocd --device MGM240PB32VNN3
+   ```
+
+2. Pro Anschluss den zugehörigen Befehl ausführen. Die Dateinamen sind
+   Beispiele für SWD-Images im S-Record-Format. Commander verifiziert
+   die geschriebenen Daten standardmäßig und startet das Ziel neu.
+
+   **J10 – Zigbee-Koordinator (EmberZNet NCP)**
+
+   ```sh
+   commander flash zigbee-ncp.s37 --openocd --device MGM240PB32VNN3
+   ```
+
+   **J11 – Thread (OpenThread RCP)**
+
+   ```sh
+   commander flash thread-rcp.s37 --openocd --device MGM240PB32VNN3
+   ```
+
+3. Über den zugehörigen USB-UART-Port prüfen, ob der Zigbee-NCP
+   beziehungsweise der Thread-RCP auf die Hostsoftware antwortet.
+   Vor dem Wechsel zwischen J10 und J11 den Pico vom USB-Kabel trennen
+   und den Carrier ausschalten.
+
+[Silicon Labs: Commander mit CMSIS-DAP](https://docs.silabs.com/simplicity-commander/latest/simplicity-commander-general-information/#openocd-connection-options) ·
+[Silicon Labs: Flash-Befehle](https://docs.silabs.com/simplicity-commander/latest/simplicity-commander-commands/device-flashing-commands)
 
 ## Übrige Anschlüsse und Pins
 
