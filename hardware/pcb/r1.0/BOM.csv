@@ -5,12 +5,12 @@ C3,10 µF,1,5,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,SMT,Mura
 C4,10 µF,1,5,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,SMT,Murata,GRM31CR71C106KAC7L,"10 µF, 16 V, X7R."
 C5,100 nF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C6,10 µF,1,5,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,SMT,Murata,GRM31CR71C106KAC7L,"10 µF, 16 V, X7R."
-C7,220 µF / 16 V Polymer,1,5,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,THT,Panasonic,16SEPC220MD,"220 uF / 16 V polymer; 8 mm body, pitch 3.5 mm, ESR 13 mOhm max. Quote exact or a separate equivalent for client approval."
+C7,220 µF / 16 V Polymer,1,5,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,THT,Panasonic,16SEPC220MD,"220 uF / 16 V polymer, 8 mm body, pitch 3.5 mm, ESR 13 mOhm max."
 C8,1 µF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71C105KA01L,"1 µF, 16 V, X7R."
 C9,100 nF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C10,33 pF C0G,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,KEMET,C0805C330J5GACTU,"33 pF, 50 V, C0G."
 C11,10 pF C0G,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,KEMET,C0805C100J5GACTU,"10 pF, 50 V, C0G."
-C12,220 µF / 16 V Polymer,1,5,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,THT,Panasonic,16SEPC220MD,"220 uF / 16 V polymer; 8 mm body, pitch 3.5 mm, ESR 13 mOhm max. Quote exact or a separate equivalent for client approval."
+C12,220 µF / 16 V Polymer,1,5,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,THT,Panasonic,16SEPC220MD,"220 uF / 16 V polymer, 8 mm body, pitch 3.5 mm, ESR 13 mOhm max."
 C13,1 µF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71C105KA01L,"1 µF, 16 V, X7R."
 C14,100 nF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C15,33 pF C0G,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,KEMET,C0805C330J5GACTU,"33 pF, 50 V, C0G."
@@ -48,7 +48,7 @@ C50,1 µF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Mura
 C51,100 nF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C52,100 nF,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C53,10 µF / 16 V X7R,1,5,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,SMT,Murata,GRM31CR71C106KAC7L,"10 µF, 16 V, X7R."
-C54,22 µF / 16 V X7R,1,5,Capacitor_SMD:C_1210_3225Metric,SMT,Murata,GRM32ER71C226KE18L,"22 µF, 16 V, X7R. Confirm ≥11 µF effective at 3.72 V including DC bias, tolerance and operating temperature."
+C54,22 µF / 16 V X7R,1,5,Capacitor_SMD:C_1210_3225Metric,SMT,Murata,GRM32ER71C226KE18L,"22 uF, 16 V, X7R. Design requirement: at least 11 uF effective at 3.72 V including DC bias, tolerance and operating temperature."
 C55,100 nF / 16 V X7R,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C56,100 nF / 16 V X7R,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,Murata,GRM21BR71H104KA01L,"100 nF, 50 V, X7R."
 C57,1 nF / 16 V C0G,1,5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,SMT,KEMET,C0805C102J5GACTU,"1 nF, 50 V, C0G."
@@ -72,13 +72,13 @@ D3,PESD3V3U1UA,1,5,Diode_SMD:D_SOD-323_HandSoldering,SMT,Nexperia,PESD3V3U1UA,SO
 D4,PESD3V3U1UA,1,5,Diode_SMD:D_SOD-323_HandSoldering,SMT,Nexperia,PESD3V3U1UA,SOD-323.
 D5,PESD3V3U1UA,1,5,Diode_SMD:D_SOD-323_HandSoldering,SMT,Nexperia,PESD3V3U1UA,SOD-323.
 D6,1N5819,1,5,Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal,THT,onsemi,1N5819RLG,"DO-41 axial Schottky, 1 A, 40 V. Observe polarity."
-D7,TPD2EUSB30ADRTR,1,5,Package_TO_SOT_SMD:SOT-883,SMT,Texas Instruments,TPD2EUSB30ADRTR,Quote matching DRT land pattern.
+D7,TPD2EUSB30ADRTR,1,5,Package_TO_SOT_SMD:SOT-883,SMT,Texas Instruments,TPD2EUSB30ADRTR,DRT package.
 D8,TPD4E1U06DBVR,1,5,Package_TO_SOT_SMD:SOT-23-6,SMT,Texas Instruments,TPD4E1U06DBVR,Six-pin DBV package.
 D9,TPD4E1U06DBVR,1,5,Package_TO_SOT_SMD:SOT-23-6,SMT,Texas Instruments,TPD4E1U06DBVR,Six-pin DBV package.
-F1,5 A träge · Halter THT,1,5,Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,THT,Schurter,0031.8201,5x20 mm PCB fuse holder; quote a compatible 5 A time-delay fuse as separate item.
-H1,M.2 3042 · M2,1,5,Carrier:M2_Standoff_M2_3042,Hardware,Vital Parts,NYS001,"Quote NYS001 as a spacer blank, finish to 1.48 mm per TE J1 drawing. Bore 2.2 mm, OD 4 mm. Include M2 screw and nut. Confirm actual fit with EM05-G."
-J1,M.2 B-Key · Quectel EM05-G 3042,1,5,Connector_PCBEdge:TE_M.2_B_2x38-1MP_P0.5mm,SMT,TE Connectivity,2199119-3,"Proposed B-key 3.2 mm. Confirm land pattern, availability and fit with EM05-G and H1."
-J2,GCT SIM8060-6-0-14-00-A,1,5,Connector_Card:nanoSIM_GCT_SIM8060-6-0-14-00,SMT,GCT,SIM8060-6-0-14-00-A,Confirm mechanical variant and orientation.
+F1,5 A träge · Halter THT,1,5,Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open,THT,Schurter,0031.8201,5x20 mm PCB fuse holder with a separate 5 A time-delay fuse.
+H1,M.2 3042 · M2,1,5,Carrier:M2_Standoff_M2_3042,Hardware,Vital Parts,NYS001,"NYS001 spacer blank, finished height 1.48 mm, bore 2.2 mm, OD 4 mm. M2 screw and nut."
+J1,M.2 B-Key · Quectel EM05-G 3042,1,5,Connector_PCBEdge:TE_M.2_B_2x38-1MP_P0.5mm,SMT,TE Connectivity,2199119-3,"B-key, 3.2 mm connector height."
+J2,GCT SIM8060-6-0-14-00-A,1,5,Connector_Card:nanoSIM_GCT_SIM8060-6-0-14-00,SMT,GCT,SIM8060-6-0-14-00-A,Nano-SIM holder with hinged cover.
 J3,"5,1 V geregelt · 5 A",1,5,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,THT,Phoenix Contact,1711725,"MKDS 3/2-5.08, 2 positions, 24 A rated."
 J4,Amphenol 132203 · SMA 90°,1,5,Carrier:SMA_Amphenol_132203_Horizontal,THT,Amphenol RF,132203,"50-ohm right-angle through-hole bulkhead SMA jack. Include nut and washer. R1.0 location: upper left, X=59.70 mm, Y=-40.50 mm in Gerber coordinates."
 J5,Amphenol 132203 · SMA 90°,1,5,Carrier:SMA_Amphenol_132203_Horizontal,THT,Amphenol RF,132203,50-ohm right-angle through-hole bulkhead SMA jack. Include nut and washer.
@@ -91,10 +91,10 @@ J11,"SWD · 2,54 mm",1,5,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Verti
 J13,CM4 Service,1,5,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,THT,Samtec,TSW-104-07-G-S,"1×4 vertical, 2.54 mm pitch."
 J14,USB-C Panel · 90 Ω Daten,1,5,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,THT,Samtec,TSW-104-07-G-S,"1×4 vertical, 2.54 mm pitch."
 J15,Service-Taster · Shutdown,1,5,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,THT,Samtec,TSW-102-07-G-S,"1×2 vertical, 2.54 mm pitch."
-J16,Molex 104031-0811 · seitlich,1,5,Carrier:microSD_Molex_104031_0811_panel,SMT,Molex,104031-0811,Side-entry microSD; confirm card entry direction and exact connector before substitution.
+J16,Molex 104031-0811 · seitlich,1,5,Carrier:microSD_Molex_104031_0811_panel,SMT,Molex,104031-0811,Side-entry microSD socket.
 J17,LITE · SELECT · USB,1,5,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,THT,Samtec,TSW-103-07-G-S,"1×3 vertical, 2.54 mm pitch."
 J17-SHUNT,Removable 2.54 mm jumper cap,1,5,2-pin 2.54 mm shunt,Hardware,Harwin,M7567-05,"Supply loose, 1 per board, 5 total."
-PANEL-USB-C,USB-C PD panel breakout (HUSB238),1,5,Off-board subassembly,Loose item,Adafruit,5991,"Supply five complete modules, loose in the same shipment. Quote as a separate line; do not mount on the carrier."
+PANEL-USB-C,USB-C PD panel breakout (HUSB238),1,5,Off-board subassembly,Loose item,Adafruit,5991,Off-board USB-C panel module.
 R1,10 kΩ,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGEO,RC0805FR-0710KL,"10 kΩ, 1%."
 R2,10 kΩ,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGEO,RC0805FR-0710KL,"10 kΩ, 1%."
 R3,10 kΩ,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGEO,RC0805FR-0710KL,"10 kΩ, 1%."
@@ -152,18 +152,18 @@ R61,10 kΩ,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGE
 R62,10 kΩ,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGEO,RC0805FR-0710KL,"10 kΩ, 1%."
 R63,12 kΩ / 1 %,1,5,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,SMT,YAGEO,RC0805FR-0712KL,"12 kΩ, 1%."
 SW1,RESET-Taster NO,1,5,Button_Switch_THT:SW_PUSH_6mm,THT,Omron,B3F-1000,"6 × 6 mm through-hole tactile switch, normally open."
-U1A,CM4 · 2 × Hirose DF40C-100DS-0.4V,1,5,Carrier:CM4_Dual_DF40C_100,SMT,Hirose,DF40C-100DS-0.4V(51),Confirm land pattern and orientation. PCB composite U1 pads 1–100.
-U1B,CM4 · 2 × Hirose DF40C-100DS-0.4V,1,5,Carrier:CM4_Dual_DF40C_100,SMT,Hirose,DF40C-100DS-0.4V(51),Confirm land pattern and orientation. PCB composite U1 pads 101–200.
+U1A,CM4 · 2 × Hirose DF40C-100DS-0.4V,1,5,Carrier:CM4_Dual_DF40C_100,SMT,Hirose,DF40C-100DS-0.4V(51),PCB composite U1 pads 1–100.
+U1B,CM4 · 2 × Hirose DF40C-100DS-0.4V,1,5,Carrier:CM4_Dual_DF40C_100,SMT,Hirose,DF40C-100DS-0.4V(51),PCB composite U1 pads 101–200.
 U2,Microchip USB2517I · QFN-64,1,5,Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP4.7x4.7mm,SMT,Microchip,USB2517I-JZX,Industrial grade QFN-64.
-U3,CY7C65213A · CDC-ACM,1,5,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm,SMT,Infineon,CY7C65213A-32LTXIT,Confirm package and ordering suffix. CDC configuration is handled separately.
-U4,IMST iM891A-XL · 404921,1,5,Carrier:IMST_iM891A_XL_35,SMT,IMST,404921,"Quote exact iM891A-XL Wireless M-Bus RF-pad variant. If unavailable, quote as customer-supplied."
+U3,CY7C65213A · CDC-ACM,1,5,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm,SMT,Infineon,CY7C65213A-32LTXIT,QFN-32 USB-UART bridge with CDC configuration.
+U4,IMST iM891A-XL · 404921,1,5,Carrier:IMST_iM891A_XL_35,SMT,IMST,404921,Wireless M-Bus module with 50-ohm RF pad.
 U5,CY7C65213A · CDC-ACM,1,5,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm,SMT,Infineon,CY7C65213A-32LTXIT,"Match U3 USB CDC bridge, QFN-32."
-U6,IMST iM891A-XL · 404921,1,5,Carrier:IMST_iM891A_XL_35,SMT,IMST,404921,Second iM891A-XL Wireless M-Bus RF-pad receiver; quote same variant as U4.
-U7,CP2102N · vorläufig,1,5,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SMT,Silicon Labs,CP2102N-A02-GQFN24,Proposed 24-pin QFN. Confirm variant.
+U6,IMST iM891A-XL · 404921,1,5,Carrier:IMST_iM891A_XL_35,SMT,IMST,404921,Wireless M-Bus module with 50-ohm RF pad.
+U7,CP2102N,1,5,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SMT,Silicon Labs,CP2102N-A02-GQFN24,QFN-24 USB-UART bridge for Zigbee.
 U8,MGM240PB32VNN3 · RFOUT,1,5,Carrier:MGM240P_RFOUT_36,SMT,Silicon Labs,MGM240PB32VNN3,External RF pin version. Zigbee firmware handled separately.
-U9,CP2102N · vorläufig,1,5,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SMT,Silicon Labs,CP2102N-A02-GQFN24,Proposed 24-pin QFN. Confirm variant.
+U9,CP2102N,1,5,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SMT,Silicon Labs,CP2102N-A02-GQFN24,QFN-24 USB-UART bridge for Thread.
 U10,MGM240PB32VNN3 · RFOUT,1,5,Carrier:MGM240P_RFOUT_36,SMT,Silicon Labs,MGM240PB32VNN3,External RF pin version. Thread firmware handled separately.
-U11,RECOM R-78K3.3-2.0,1,5,Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT,THT,RECOM,R-78K3.3-2.0,Verify SIP-3 dimensions against footprint.
+U11,RECOM R-78K3.3-2.0,1,5,Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT,THT,RECOM,R-78K3.3-2.0,SIP-3 DC/DC converter.
 U12,LT1963AEQ#PBF,1,5,Package_TO_SOT_SMD:TO-263-5_TabPin3,SMT,Analog Devices,LT1963AEQ#PBF,Adjustable DDPAK-5; accept manufacturer tape/reel packaging variant only. Solder the GND tab.
 U13A,Raspberry Pi Pico · Steckfassung 2 × 20,1,5,Module:RaspberryPi_Pico_Common_THT,THT,Samtec,SSW-120-01-G-S,"1×20 2.54 mm socket, nominal 8.5 mm body. Mount both rails 17.78 mm apart."
 U13B,Raspberry Pi Pico · Steckfassung 2 × 20,1,5,Module:RaspberryPi_Pico_Common_THT,THT,Samtec,SSW-120-01-G-S,"1×20 2.54 mm socket, nominal 8.5 mm body. Mount both rails 17.78 mm apart."
@@ -172,9 +172,9 @@ U15,SN74LVC1G17 · Pico → CM4,1,5,Package_TO_SOT_SMD:SOT-23-5,SMT,Texas Instru
 U16,TPS3808G01DBVR,1,5,Package_TO_SOT_SMD:SOT-23-6,SMT,Texas Instruments,TPS3808G01DBVR,"Adjustable voltage supervisor, SOT-23-6."
 U17,SN74LVC1G17DBVR,1,5,Package_TO_SOT_SMD:SOT-23-5,SMT,Texas Instruments,SN74LVC1G17DBVR,"Noninverting Schmitt buffer, SOT-23-5."
 U18,FSUSB42MUX · USB 2.0 Host / Flash,1,5,Package_SO:MSOP-10_3x3mm_P0.5mm,SMT,onsemi,FSUSB42MUX,Ten-pin MSOP package.
-U19,RT9742GGJ5 · SD-Speisung,1,5,Package_TO_SOT_SMD:SOT-23-5,SMT,Richtek,RT9742GGJ5,Match exact enable polarity and TSOT-23-5 pinout.
+U19,RT9742GGJ5 · SD-Speisung,1,5,Package_TO_SOT_SMD:SOT-23-5,SMT,Richtek,RT9742GGJ5,TSOT-23-5 power switch.
 U20,TS3A27518EPWR,1,5,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,SMT,Texas Instruments,TS3A27518EPWR,TSSOP-24 PW package.
-U21,USB2244I-AEZG,1,5,Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP4.1x4.1mm,SMT,Microchip,USB2244I-AEZG,"Industrial 36-QFN, 6 x 6 mm, exposed pad 4.1 x 4.1 mm. Confirm ordering suffix."
+U21,USB2244I-AEZG,1,5,Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP4.1x4.1mm,SMT,Microchip,USB2244I-AEZG,"Industrial 36-QFN, 6 x 6 mm, exposed pad 4.1 x 4.1 mm."
 U22,SN74LVC1G3157DBVR,1,5,Package_TO_SOT_SMD:SOT-23-6,SMT,Texas Instruments,SN74LVC1G3157DBVR,DBV SOT-23-6.
 U23,TPS3808G33DBVR,1,5,Package_TO_SOT_SMD:SOT-23-6,SMT,Texas Instruments,TPS3808G33DBVR,"G33 threshold variant, DBV SOT-23-6."
 Y1,24 MHz · CL 18 pF,1,5,Crystal:Crystal_HC49-U_Vertical,THT,Abracon,ABL-24.000MHZ-B2,"24 MHz, 18 pF, through-hole HC-49/US."

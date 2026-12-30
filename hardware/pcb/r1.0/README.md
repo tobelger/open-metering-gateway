@@ -19,13 +19,10 @@ IPC‑4761 Typ VII zu füllen und zu überkupfern. Die übrigen Vias
 folgen den Fertigungsdaten. Gerber und Positionsdatei verwenden
 absolute Koordinaten in Millimetern mit X nach rechts und Y nach oben.
 
-Fertigungsbetrieb und Bestücker sollen den tatsächlichen Lagenaufbau,
-90 Ω für die USB-Differenzpaare und 50 Ω für die HF-Leitungen prüfen.
-Der 85,24 mm lange J4-Pfad ergibt rechnerisch rund 50,5 Ω bei
-0,1785 mm Abstand zur In1-Massefläche und 35 µm Außenkupfer. J4 und J5
-sind 140,6 mm voneinander entfernt. Die HF-Anpassung muss am Prototyp
-gemessen werden. Prüfe vor Freigabe auch Steckverbinder-Passungen,
-C54 unter DC-Vorspannung, LTE-Anlauf sowie RF- und USB-Firmware.
+Die Zielimpedanzen des Layouts betragen 90 Ω differentiell für USB und
+50 Ω für die HF-Leitungen. Der 85,24 mm lange J4-Pfad ergibt rechnerisch
+rund 50,5 Ω bei 0,1785 mm Abstand zur In1-Massefläche und 35 µm
+Außenkupfer. J4 und J5 sind 140,6 mm voneinander entfernt.
 
 Das separate Adafruit 5991 ist in der Stückliste ein loses Zubehörteil.
 Die Trägerplatine wird an J3 mit geregelten 5,1 V DC versorgt. Für den
@@ -88,8 +85,6 @@ am Carrier haben keine mechanische Verpolsicherung.
    flashen. Vor dem Umstecken die Platine wieder ausschalten.
 
 Die Pinbelegung ist mit Schaltplan und Debugger-Handbuch abgeglichen.
-Der Flash-Test und die Abnahme beider Firmwarevarianten auf der
-bestückten R1.0-Platine stehen aus.
 [Silicon Labs UG548, Abschnitte 2.3.3 und 4](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf)
 
 ## OMS-Empfänger über SWD programmieren
@@ -126,8 +121,7 @@ Carrier anschließend über **J3 mit 5,1 V DC** versorgen. Beim
 ST-LINK/V2 am 20-poligen Anschluss **VAPP (1/2), SWDIO (7),
 SWCLK (9), NRST (15) und GND (z. B. 4)** verwenden. Nach dem Schreiben
 und Verifizieren den Empfänger mit der Geräteabfrage und einem
-empfangenen Telegramm prüfen. Die Programmierung auf bestückter
-R1.0-Hardware steht noch zur Erprobung aus.
+empfangenen Telegramm prüfen.
 [ST-LINK/V2, Handbuch UM1075, Tabelle 4](https://www.st.com/resource/en/user_manual/um1075-stlinkv2-incircuit-debuggerprogrammer-for-stm8-and-stm32-stmicroelectronics.pdf#page=12)
 
 ## Übrige Anschlüsse und Pins
@@ -156,6 +150,6 @@ die M.2-LTE-Karte auf, **J2** die Nano-SIM und **J16** die microSD.
 Die Kontaktbelegung dieser Fassungen steht im
 [R1.0-Schaltplan](Open-Metering-Carrier-R10.kicad_sch).
 
-[Architektur und Abnahmeplan](../../ARCHITEKTUR.md) ·
+[Hardwarearchitektur](../../ARCHITEKTUR.md) ·
 [Softwarebestückung](../../../software/README.md) ·
 [Herkunft und Hardwarelizenz](../../NOTICE.md)

@@ -13,8 +13,7 @@ Ein optionales M.2-Modem stellt den LTE-Uplink bereit.
 | Software | [Beispielhafte Softwarebestückung für R1.0](software/README.md) |
 
 **Projektstand:** R1.0 ist ein Prototyp. Die veröffentlichten
-KiCad-Berichte enthalten keine ERC- und DRC-Befunde. Die Abnahme bestückter
-Platinen, der Gehäusepassung und des vollständigen Funkbetriebs steht aus.
+KiCad-Berichte enthalten keine ERC- und DRC-Befunde.
 
 ## Lizenz
 

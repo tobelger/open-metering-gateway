@@ -4,8 +4,8 @@ C22,C0G · DNP,DNP in KiCad
 C23,C0G · DNP,DNP in KiCad
 C24,C0G · DNP,DNP in KiCad
 CM4,Raspberry Pi Compute Module 4,Plug-in module; excluded from carrier assembly
-D1,"TVS 4,7 V · DNP bis Prüfung",DNP in KiCad
-ENCLOSURE,"Enclosure, coax leads and antenna whips",Off-board hardware; excluded from this quote
+D1,"TVS 4,7 V · DNP",DNP in KiCad
+ENCLOSURE,"Enclosure, coax leads and antenna whips",Off-board hardware; excluded from carrier assembly
 J12,"GPIO · 3,3 V Pegel",DNP in KiCad
 LTE,Quectel EM05-G,Plug-in M.2 modem; excluded from carrier assembly
 MEDIA,nano SIM and microSD media,Removable media; J2 and J16 sockets are included

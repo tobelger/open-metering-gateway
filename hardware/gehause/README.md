@@ -40,8 +40,6 @@ beim Slicen keine eingeschlossenen Stützstrukturen bekommen.
 [Ansicht der verdeckten Aufhängung](Rueckseite.png)
 
 Die STL-Geometrie wurde auf geschlossene Körper und die beiden
-Gehäuseteile auf modellseitige Überschneidungen geprüft. Ein physischer
-Probedruck, die Tragprobe der Aufhängung und die Passprüfung mit der
-bestückten Platine stehen aus.
+Gehäuseteile auf modellseitige Überschneidungen geprüft.
 
 [Herkunft und Hardwarelizenz](../NOTICE.md)

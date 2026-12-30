@@ -33,5 +33,4 @@ Zeitraum anzeigen.
 
 Die Erstprogrammierung von U8 und U10 ist in der
 [Hardware-Anleitung](../hardware/pcb/r1.0/README.md#zigbee-und-thread-über-swd-programmieren)
-beschrieben. Firmware und Hostsoftware müssen auf der bestückten R1.0
-gemeinsam erprobt werden.
+beschrieben.
