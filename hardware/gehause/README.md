@@ -43,3 +43,5 @@ Die STL-Geometrie wurde auf geschlossene Körper und die beiden
 Gehäuseteile auf modellseitige Überschneidungen geprüft. Ein physischer
 Probedruck, die Tragprobe der Aufhängung und die Passprüfung mit der
 bestückten Platine stehen aus.
+
+[Herkunft und Hardwarelizenz](../NOTICE.md)

@@ -83,7 +83,7 @@ Belegung. Das EM05-G unterstützt unter anderem die LTE-Bänder 20 und 28.
 
 ## Treibervertrag am 868-MHz-Pfad
 
-Am laufenden Referenzgerät beobachtet:
+Der IMST iU891A dient als Referenz für die Schnittstelle:
 
 - USB-Gerät `04b4:0003`, Cypress iU891A.
 - Linux bindet `cdc_acm` ein und stellt einen seriellen Port bereit.
@@ -98,7 +98,7 @@ Am laufenden Referenzgerät beobachtet:
 | UART | Bridge-TX zu Modul-RXD, Bridge-RX zu Modul-TXD. Pegel und Versorgung anhand beider Datenblätter und an der Testhardware prüfen. |
 | Reset / Boot | Stick-Datenblatt dokumentiert Reset an GPIO2 und Boot an GPIO3 der Bridge. Test- und Programmierzugang vorsehen. |
 | Funk | Beim Modul mit RF-Pad ein kontrollierter 50-Ω-Pfad zum Antennenanschluss. Die U.FL-Modulvariante ist eine Alternative für die erste Hardwareprüfung. |
-| Abnahmepunkt | Linux-Port erkannt, IMST-Geräteabfrage erfolgreich, T1/C1 eingestellt, gültige FAW- und Wärmezählertelegramme in der bestehenden SQLite-Pipeline. |
+| Abnahmepunkt | Linux-Port erkannt, IMST-Geräteabfrage erfolgreich, T1/C1 eingestellt, gültige Wasser- und Wärmezählertelegramme in der Erfassungssoftware. |
 
 IMST nennt im Modul-Datenblatt einen **STM32WLE5**. Eine Ausführung mit
 nacktem SoC würde auch Takt, HF-Anpassung, Filter, Stromversorgung und
@@ -131,8 +131,8 @@ sendenden Zählern.
   optimaler Abstand. Sinnvolle Platzierung kann zusätzliche externe
   Antennenanschlüsse erfordern.
 - Vor der eigenen Platine zwei iU891A parallel am Testrechner betreiben.
-  wmbusmeters kann mehrere Empfänger über getrennte `device=`-Zeilen
-  ansprechen und identische Rahmen während seines kurzen
+  wmbusmeters kann mehrere Empfänger ansprechen und identische Rahmen
+  während seines kurzen
   Duplikatfensters unterdrücken. Bei normaler Ablage wird dadurch nicht
   automatisch der Empfang mit dem besten RSSI für jeden Rahmen ausgewählt.
 - Für die Messung je Pfad getrennt erfassen: Anzahl gültiger Telegramme,
@@ -174,3 +174,7 @@ Für die erste konkrete Stückliste fehlen noch die Modell- und
 Revisionsangaben der beiden 2,4-GHz-Sticks, die Bestätigung von IMST
 zur lieferbaren Wireless-M-Bus-Firmware sowie der Linux- und SIM-Test
 der vorgesehenen LTE-Karte.
+
+[SWD-Anleitung für J10 und J11](pcb/r1.0/README.md#zigbee-und-thread-über-swd-programmieren) ·
+[Softwarebestückung](../software/README.md) ·
+[Herkunft und Hardwarelizenz](NOTICE.md)

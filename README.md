@@ -1,17 +1,24 @@
 # Open Metering Gateway
 
-Ein lokales Gateway für Wasser- und Wärmezähler mit Wireless M-Bus,
-SQLite, HTTPS-Dashboard und optionaler Sicherung. Der R1.0-Carrier für
-das Raspberry Pi Compute Module 4 ergänzt Zigbee, Thread und einen
-M.2-Steckplatz für ein LTE-Modul.
+Das Open Metering Gateway ist ein Open-Hardware-Projekt für die lokale
+Erfassung von Wasser- und Wärmezählern über Wireless M-Bus (OMS).
+Die Trägerplatine R1.0 für das Raspberry Pi Compute Module 4 verbindet
+zwei OMS-Empfänger mit getrennten Funkpfaden für Zigbee und Thread.
+Ein optionales M.2-Modem stellt den LTE-Uplink bereit.
 
 | Bereich | Einstieg |
 | --- | --- |
-| Platine | [R1.0 in KiCad und Fertigungsdaten](hardware/pcb/r1.0/README.md) |
+| Platine | [KiCad-Quellen, Fertigungsdaten und SWD-Anleitung](hardware/pcb/r1.0/README.md) |
 | Gehäuse | [Druckdateien und verdeckte Wandmontage](hardware/gehause/README.md) |
-| Software | [Empfohlener Aufbau und Bauanleitung](software/README.md) |
+| Software | [Beispielhafte Softwarebestückung für R1.0](software/README.md) |
 
-**Projektstand:** R1.0 ist ein Prototyp. KiCad meldet null ERC- und
-DRC-Befunde. Die Abnahme bestückter Platinen, der Gehäusepassung und des
-vollständigen Funkbetriebs steht aus. Die Softwareanleitung unterscheidet
-den bewährten OMS-Datensammler von den geplanten Funkdiensten des CM4.
+**Projektstand:** R1.0 ist ein Prototyp. Die veröffentlichten
+KiCad-Berichte enthalten keine ERC- und DRC-Befunde. Die Abnahme bestückter
+Platinen, der Gehäusepassung und des vollständigen Funkbetriebs steht aus.
+
+## Lizenz
+
+Die eigenen Platinen- und Gehäuseentwürfe von **Tobias Belger
+(@tobelger)** stehen unter [CERN-OHL-S 2.0](LICENSE).
+Der [Herkunfts- und Lizenzhinweis](hardware/NOTICE.md) beschreibt den
+Geltungsbereich und nennt die Originalquelle.
