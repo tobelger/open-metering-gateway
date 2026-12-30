@@ -9,7 +9,7 @@ Originalprojekt: Open Metering Gateway
 Source Location: https://github.com/tobelger/open-metering-gateway
 
 Der Lizenzhinweis gilt für die eigenen Hardwareentwürfe in
-[`pcb/`](pcb/r1.0/) und [`gehause/`](gehause/) einschließlich
+[`pcb/`](pcb/) und [`gehause/`](gehause/) einschließlich
 KiCad-Schaltplan und -Layout, eigener Bauteilbibliotheken,
 parametrischer Gehäusequelle und daraus erzeugter Fertigungs- und
 Druckdateien. Es gilt der vollständige [Lizenztext](../LICENSE).

@@ -1,4 +1,4 @@
-# Beispielhafte Softwarebestückung für Carrier R1.0
+# Beispielhafte Softwarebestückung für Carrier R1.0 und R1.1
 
 Als Basis auf dem **Raspberry Pi Compute Module 4** empfiehlt sich
 **Raspberry Pi OS Lite (64 Bit)**. Darauf passen je nach bestückten

@@ -1,10 +1,11 @@
 # Trägerplatine für das Open Metering Gateway
 
-Der [Carrier R1.0](pcb/r1.0/README.md) nimmt ein CM4 auf. Er verbindet
+Der [Carrier R1.1](pcb/r1.1/README.md) nimmt ein CM4 auf. Er verbindet
 zwei OMS-Empfänger, Zigbee, Thread und ein optionales M.2-LTE-Modul über
 einen internen USB-Hub. Die vier SMA-Buchsen sind für seitlich
 abgehende Antennen ausgelegt. Der Carrier hat eine Steckfassung für
-einen Raspberry Pi Pico mit UART und GPIO-Anschlüssen.
+einen Raspberry Pi Pico mit UART und GPIO-Anschlüssen. R1.1 bestückt
+zusätzlich Q1, Q2 und R44 bis R48 für den Watchdog.
 
 Für die meisten passiven Bauteile kommen 0805 und 1206 zum Einsatz.
 Die feinen Fassungen, QFN-Bausteine und Funkmodule mit verdeckten
@@ -31,7 +32,7 @@ flowchart LR
     T --- D["2,4 GHz · Thread-Antenne"]
 ```
 
-| Block | Ausführung in R1.0 |
+| Block | Ausführung in R1.1 |
 | --- | --- |
 | Rechner und Speicher | Raspberry Pi Compute Module 4. CM4 Lite kann den microSD-Slot direkt nutzen. Ein CM4 mit eMMC kann ihn über den internen USB-Kartenleser ansprechen. |
 | USB | Microchip USB2517 mit sieben Downstream-Ports. Zwei Ports führen zu den OMS-Empfängern, je einer zu Zigbee, Thread, LTE und zum Kartenleser. |
