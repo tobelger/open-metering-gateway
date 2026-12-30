@@ -52,20 +52,13 @@ sind einreihige 1×5-Stiftleisten im 2,54-mm-Raster
 [R1.0-Schaltplan](Open-Metering-Carrier-R10.kicad_sch).
 Die USB-C-Buchse über J14 dient zum Flashen des CM4.
 
-### Adapter und Kabel
+### Debugger und Anschluss
 
-| Teil | Empfehlung | Bezugsquelle |
-| --- | --- | --- |
-| SWD-Debugger | Silicon Labs **SI-DBG1015A**. Ein Adapter für beide Module. Das 10-polige Mini-Simplicity-Kabel liegt bei. | [Farnell](https://de.farnell.com/silicon-labs/si-dbg1015a/simplicity-link-debugger-usb-typ/dp/4218359) · [DigiKey](https://www.digikey.de/de/products/detail/silicon-labs/SI-DBG1015A/20412634) |
-| Breakout | **Adafruit 2743**. Das Mini-Simplicity-Kabel kommt auf die 2×5-Stiftleiste im 1,27-mm-Raster. Die beiliegende 2,54-mm-Stiftleiste einlöten. | [Adafruit](https://www.adafruit.com/product/2743) · [Eckstein](https://eckstein-shop.de/Adafruit-SWD-Cable-Breakout-2x5-127mm-for-ARM-Dev-Board) |
-| Anschluss an den Carrier | Fünf kurze Jumperleitungen **Buchse–Buchse**, 2,54 mm, etwa 10 cm. | [Eckstein](https://eckstein-shop.de/QITA40p10cmJumperWireKabelFemaletoFemaleSteckbrC3BCckenSteckbrett) |
-| Anschluss an den Rechner | USB-C-Datenkabel für den Debugger. | Separat beschaffen, falls noch keines vorhanden ist. |
-
-Bei der Recherche kostete das Set aus Debugger, Breakout und Jumpern
-rund 44–46 € inkl. MwSt. vor Versand. Der SI-DBG1015A unterstützt
-Simplicity Studio und Simplicity Commander und ist für die beiden
-Module die günstigere Alternative zum J-Link BASE.
-[Silicon Labs – Simplicity Link Debugger](https://www.silabs.com/development-tools/wireless/simplicity-link-debugger?tab=overview)
+Für beide Module verwenden wir den **Silicon Labs SI-DBG1015A** mit
+einem **Adafruit 2743** als Breakout. Das Mini-Simplicity-Kabel verbindet
+den Debugger mit dem Breakout. Fünf Buchse–Buchse-Leitungen führen von
+dort zu **J10 oder J11**. Der Debugger wird per USB-C mit dem Rechner
+verbunden und mit Simplicity Studio oder Simplicity Commander bedient.
 
 ### Pinbelegung und Anschluss
 
@@ -98,6 +91,44 @@ Die Pinbelegung ist mit Schaltplan und Debugger-Handbuch abgeglichen.
 Der Flash-Test und die Abnahme beider Firmwarevarianten auf der
 bestückten R1.0-Platine stehen aus.
 [Silicon Labs UG548, Abschnitte 2.3.3 und 4](https://www.silabs.com/documents/public/user-guides/ug548-brd1015a-user-guide.pdf)
+
+## OMS-Empfänger über SWD programmieren
+
+**J8** gehört zum OMS-Empfänger **U4 (OMS A)**, **J9** zu **U6 (OMS B)**.
+Die Stückliste sieht für beide ein **IMST iM891A-XL, Bestellnummer
+404921**, vor. IMST führt diese Variante mit Wireless-M-Bus-Firmware.
+Wenn die gelieferte Firmware zum verwendeten IMST-Hosttreiber passt,
+ist kein separates Erstflashen nötig. Geprüft wird das pro Empfänger
+über die Geräteabfrage und den Empfang eines gültigen
+Wireless-M-Bus-Telegramms im vorgesehenen Betriebsmodus.
+[IMST-Datenblatt, Bestellvarianten und Programmierschnittstellen](https://wireless-solutions.de/data/Wireless%20Solutions/Downloads/iM891A-XL-wM-Bus/iM891A_XL_Datasheet.pdf)
+
+Ist ein Modul unprogrammiert oder braucht eine andere Firmwareversion,
+das für die **iM891A-XL-Wireless-M-Bus-Variante** freigegebene Image bei
+IMST beziehen. Für den STM32 im OMS-Modul sieht IMST einen STM32-fähigen
+SWD-Programmer vor, etwa **ST-LINK/V2**. Zum Schreiben und Verifizieren
+kann **STM32CubeProgrammer** verwendet werden. Die oben gezeigte
+Mini-Simplicity-Verdrahtung gilt für den Silicon-Labs-Debugger an den
+Zigbee- und Thread-Modulen.
+[IMST, SWD-Schnittstelle](https://wireless-solutions.de/data/Wireless%20Solutions/Downloads/iM891A-XL-wM-Bus/iM891A_XL_Datasheet.pdf#page=16) ·
+[STM32CubeProgrammer](https://www.st.com/content/st_com/en/stm32cubeprogrammer.html)
+
+| Pin an J8 oder J9 | Signal am STM32-Programmer |
+| ---: | --- |
+| 1 | VAPP / VTref, 3,3-V-Referenz vom Carrier |
+| 2 | SWDIO |
+| 3 | SWCLK |
+| 4 | nRESET / NRST |
+| 5 | GND |
+
+Jeweils einen Empfänger bei ausgeschalteter Platine anschließen. Den
+Carrier anschließend über **J3 mit 5,1 V DC** versorgen. Beim
+ST-LINK/V2 am 20-poligen Anschluss **VAPP (1/2), SWDIO (7),
+SWCLK (9), NRST (15) und GND (z. B. 4)** verwenden. Nach dem Schreiben
+und Verifizieren den Empfänger mit der Geräteabfrage und einem
+empfangenen Telegramm prüfen. Die Programmierung auf bestückter
+R1.0-Hardware steht noch zur Erprobung aus.
+[ST-LINK/V2, Handbuch UM1075, Tabelle 4](https://www.st.com/resource/en/user_manual/um1075-stlinkv2-incircuit-debuggerprogrammer-for-stm8-and-stm32-stmicroelectronics.pdf#page=12)
 
 ## Übrige Anschlüsse und Pins
 
